@@ -1,0 +1,14 @@
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\bin\Debug\net8.0\MinFinderCSharp.exe
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\bin\Debug\net8.0\MinFinderCSharp.deps.json
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\bin\Debug\net8.0\MinFinderCSharp.runtimeconfig.json
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\bin\Debug\net8.0\MinFinderCSharp.dll
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\bin\Debug\net8.0\MinFinderCSharp.pdb
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.AssemblyInfoInputs.cache
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.AssemblyInfo.cs
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.csproj.CoreCompileInputs.cache
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.dll
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\refint\MinFinderCSharp.dll
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.pdb
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\MinFinderCSharp.genruntimeconfig.cache
+C:\Users\celce\Desktop\MinFinderCSharp\MinFinderCSharp\obj\Debug\net8.0\ref\MinFinderCSharp.dll
